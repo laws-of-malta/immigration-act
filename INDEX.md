@@ -13,6 +13,7 @@
 - [5. · Prohibited immigrants.](art-005.md)
 - [6. · Powers of Principal Immigration Officer.](art-006.md)
 - [7. · Residence permit.](art-007.md)
+- [7A. · Permanent residence certificates.](art-007A.md)
 - [8. · Visas.](art-008.md)
 - [9. · Leave to land or to remain in Malta to be signified by permit or endorsement on passport.](art-009.md)
 - [10. · Temporary detention.](art-010.md)
