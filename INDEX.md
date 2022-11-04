@@ -11,6 +11,7 @@
 - [4A. · Special provisions.](art-004A.md)
 - [PART IV · PROHIBITED IMMIGRANTS](other/Part-IV.md)
 - [5. · Prohibited immigrants.](art-005.md)
+- [5A. · Appointment of an interim legal guardian.](art-005A.md)
 - [6. · Powers of Principal Immigration Officer.](art-006.md)
 - [7. · Residence permit.](art-007.md)
 - [7A. · Permanent residence certificates.](art-007A.md)
