@@ -45,3 +45,4 @@
 - [34. · Place of detention. Regulations establishing a detention service.](art-034.md)
 - [35. · Prohibition of entry to persons without accommodation in Malta.](art-035.md)
 - [36. · Regulations.](art-036.md)
+- [37. · Power to make regulations with respect to exclusive economic zone or environment protection area.](art-037.md)
